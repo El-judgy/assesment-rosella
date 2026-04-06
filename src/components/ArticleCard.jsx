@@ -24,10 +24,13 @@ function ArticleCard({ article, toggleBookmark, isBookmarked }) {
 
                 {/* Title */}
                 <a
-                    className="block mb-4 text-lg font-bold transition leading-5"
-                >
-                    {article.title}
-                </a>
+  href={article.url}
+  target="_blank"
+  rel="noreferrer"
+  className="block mb-4 text-lg font-bold transition leading-5"
+>
+  {article.title}
+</a>
 
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2 mb-3">
